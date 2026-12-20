@@ -10,5 +10,8 @@ fn main() {
     let e = game_path::smooth_path(xs[..], ys[..], 1);
     assert(!e.ok && e.rc == 1);
     assert(game_path::path_diagnostic(e.rc) == "invalid_waypoint_array");
+    assert(game_path::path_diagnostic(0) == "ok");
+    assert(game_path::path_diagnostic(1) == "invalid_waypoint_array");
+    assert(game_path::path_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
