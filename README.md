@@ -1,6 +1,6 @@
 # k-game-path
 
-K1538 · 移动路径平滑 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1538 · 移动路径平滑 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 移动路径共线抽稀平滑器，剔除冗余共线中间路点并始终保留起终点，确保简化后顶点数单调不增。
 
@@ -11,7 +11,7 @@ K1538 · 移动路径平滑 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import game_path;`：
 
 ```sh
-k add kense-labs/k-game-path --version "^0.1.0"
+k add kense-labs/k-game-path --version "^0.1.1"
 k lock
 k audit
 ```
