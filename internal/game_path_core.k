@@ -1,4 +1,4 @@
-namespace core;
+namespace game_path_core;
 
 import std;
 

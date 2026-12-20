@@ -1,7 +1,7 @@
 namespace game_path;
 
 import std;
-import .internal.core;
+import .internal.game_path_core;
 
 struct SmoothResult {
     ok:           bool = false,
@@ -22,7 +22,7 @@ fn smooth_path(xs: const i64[:], ys: const i64[:], n: i64) -> SmoothResult {
     }
     var kept: i64 = 2;
     for i in 1..(n - 1) {
-        if !core::is_collinear(xs[i - 1], ys[i - 1], xs[i], ys[i], xs[i + 1], ys[i + 1]) {
+        if !game_path_core::is_collinear(xs[i - 1], ys[i - 1], xs[i], ys[i], xs[i + 1], ys[i + 1]) {
             kept += 1;
         }
     }

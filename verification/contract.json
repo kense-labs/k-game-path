@@ -2,7 +2,7 @@
   "scope": "纯 K 移动路径共线抽稀平滑器，剔除冗余共线中间路点并始终保留起终点，确保简化后顶点数单调不增。",
   "domain": "路点数(0..5)与共线/折线构型共 16 组路径平滑验证。",
   "mutant": [
-    "        if !core::is_collinear(xs[i - 1], ys[i - 1], xs[i], ys[i], xs[i + 1], ys[i + 1]) {",
+    "        if !game_path_core::is_collinear(xs[i - 1], ys[i - 1], xs[i], ys[i], xs[i + 1], ys[i + 1]) {",
     "        if true {"
   ]
 }
